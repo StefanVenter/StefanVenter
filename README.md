@@ -9,4 +9,4 @@
 - 🌍 Work-Integrated Learning: Full-stack development & testing for Samasara Global FZCO (Dubai fintech)
 - 🥇 Six-time South African Kickboxing Champion
 
-📫 Reach me: [LinkedIn](www.linkedin.com/in/stéfan-venter) | [Email](mailto:venterstefan777@gmail.com)
+📫 Reach me: [LinkedIn](https://www.linkedin.com/in/stéfan-venter) | [Email](mailto:venterstefan777@gmail.com)
